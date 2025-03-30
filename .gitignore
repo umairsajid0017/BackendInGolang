@@ -20,3 +20,5 @@ gopath/
 
 # Go workspace file
 go.work
+config.bat
+node_modules
