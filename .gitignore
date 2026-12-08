@@ -21,7 +21,5 @@ gopath/
 # Go workspace file
 go.work
 node_modules
-.env
-.env.*
 !.env.example
-/.vscode/
+config.bat
